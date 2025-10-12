@@ -1,7 +1,7 @@
-79d9219d978bbaee5eb38457d7e76598 *DESCRIPTION
+c3b08846f984b6a2d0ace36a9c9fbc90 *DESCRIPTION
 b1866b0d965a313b7e795810a0cd3f8d *LICENSE
 a15cf67f46646df739c7c26bd7b8c262 *NAMESPACE
-807e807bbdc9ea1ba57e43fdd5f7471b *NEWS.md
+45fb65a034f1b311862a1dea90aa5871 *NEWS.md
 497bf4b95e521e08ed2b5e96915c229e *R/adjust2integers.R
 45248abdab873b67805250754f014797 *R/auxiliar.R
 89fe4edfa3cb72c993e82d383544bec9 *R/auxiliar_lp_apriori.R
@@ -17,7 +17,7 @@ b6664e4b2a49dc1ae9bacc661a8d6e41 *R/nslphom_dual.R
 24fafec921aa01e3971634489ace9709 *R/nslphom_joint.R
 8d44ce8a004f6073ccaeed0b8903a94e *R/plot.R
 28e0953f2d796d8a12722520ed3047ef *R/print.R
-d93ed92c4a9437da41771fba3c7afb90 *R/rslphom.R
+4e5d92742743300164e2bc13879c0c40 *R/rslphom.R
 8d038307cc1b396dccca44595373e634 *R/summary.R
 f7eef94ba86c8afdcd19c836fb0ae4be *R/tslphom.R
 3498c816a45a9ef1e47351d4b2aa5643 *R/tslphom_dual.R
@@ -27,7 +27,7 @@ f01682ffd9d5582c0d3b8a226f3c2b16 *build/partial.rdb
 2fe1c35869cc45e99867047f403af99a *data/France2017P.rda
 b5e87a6fbbdf592a98acc9a54a28b5a0 *inst/CITATION
 70a6d41ebffff95d8ea10ad0e7edca62 *man/France2017D.Rd
-c53b4d9a154bd64af43ff4f4ad3e35b9 *man/France2017P.Rd
+84e303e570161c142abe32b879e159a2 *man/France2017P.Rd
 0aeda5580256ea4c5b616886d2e57c5c *man/adjust2integers.Rd
 87f544c7ec8eb249bb2060fc082290cf *man/confidence_intervals_pjk.Rd
 16c5f2fa87436d8f2fac0c5a6b8643d8 *man/error_lphom.Rd
@@ -42,7 +42,7 @@ c2d95b41f2f125321b0a57bf50ae188d *man/nslphom.Rd
 8d62abb373315a7994864c045f50d853 *man/plot.lphom.Rd
 ad3df4694595479662b3edb81542751d *man/print.lphom.Rd
 a552b7692f9281bad02451ef7e94eab4 *man/print.summary.lphom.Rd
-b8d16ae243da1ab5842b5e70e97aedc8 *man/rslphom.Rd
+c14f96833b87c68968482b1085c862e8 *man/rslphom.Rd
 29283b4b9fdb9091da5dd2cbbdde61f7 *man/summary.lphom.Rd
 4a423c1037a7105807d2d8b7378132f6 *man/tslphom.Rd
 6f6f1f73763b08a41fe9b112aaf77b05 *man/tslphom_dual.Rd

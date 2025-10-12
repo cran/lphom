@@ -1,6 +1,10 @@
+### Package changes from previous lphom version 0.3.5-6
+
+Compared to version 0.3.5-6 of lphom, the new version includes additional capabilities and outputs in the `rslphom` function. If the new argument `confidence` is a number between 0 and 1, it saves all the (final and intermediate) unit tables estimated by rescaling each unit and also derives confidence intervals from them.
+
 ### Package changes from previous lphom version 0.3.5-5
 
-Compared to version 0.3.5-5 of lphom, the new version includes more actual references.
+Compared to version 0.3.5-5 of lphom, the new version includes updated references.
 
 ### Package changes from previous lphom version 0.3.5-4
 

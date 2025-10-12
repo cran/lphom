@@ -10,6 +10,7 @@ rslphom(
   emphasis = 0.995,
   new_and_exit_voters = c("raw", "regular", "ordinary", "enriched", "adjust1", "adjust2",
     "simultaneous", "semifull", "full", "fullreverse", "gold"),
+  confidence = NULL,
   apriori = NULL,
   lambda = 0.5,
   uniform = TRUE,
@@ -51,6 +52,13 @@ This argument allows, in addition to the options discussed in Pavia
 \code{raw}, \code{regular}, \code{ordinary}, \code{enriched}, \code{adjust1}, \code{adjust2},
 \code{simultaneous}, \code{semifull}, \code{full}, \code{fullreverse} and \code{gold}.
 Default, \code{raw}.}
+
+\item{confidence}{A numeric value between 0 and 1 indicating that confidence intervals
+should be estimated using all the intermediate unit tables
+obtained by rescaling each unit. If \code{NULL} (default), no confidence intervals
+are computed. Confidence interval estimation is only allowed when a single
+weight is considered. That is, this argument is automatically set to \code{NULL} if
+\code{emphasis} is a vector of length greater than one.}
 
 \item{apriori}{data.frame (or matrix) of order J0xK0 with an initial estimate of the
 (row-standarized) global voter transition proportions/fractions, pjk0, between
@@ -121,14 +129,17 @@ of the census, net exits are omitted (i.e., K = K2) even when estimates for net 
 \item{HETe}{ The estimated heterogeneity index as defined in equation (15) of Pavia and Romero (2022).}
 \item{VTM.complete}{ A matrix of order JxK with the estimated proportions of row-standardized vote transitions from election 1 to election 2, including in \code{raw}, \code{regular}, \code{ordinary} and \code{enriched} scenarios the row and the column corresponding to net_entries and net_exits even when they are really small, less than 1\% in all units.}
 \item{VTM.complete.votes}{ A matrix of order JxK with the estimated vote transitions from election 1 to election 2, including in \code{raw}, \code{regular}, \code{ordinary} and \code{enriched} scenarios the row and the column corresponding to net_entries and net_exits even when they are really small, less than 1\% in all units.}
-\item{VTM.prop.units}{ An array of order JxKxI with the estimated proportions of vote transitions from election 1 to election 2 attained for each unit after adjusting the \strong{lphom()} initial estimate.}
-\item{VTM.votes.units}{ An array of order JxKxI with the estimated matrix of vote transitions from election 1 to election 2 attained for each unit after adjusting the \strong{lphom()} initial estimate.}
+\item{VTM.prop.units}{ An array of order JxKxI with the estimated proportions of vote transitions from election 1 to election 2 attained for each unit corresponding to the emphasis (weight) minimum observed errors.}
+\item{VTM.votes.units}{ An array of order JxKxI with the estimated matrix of vote transitions from election 1 to election 2 attained for each unit corresponding to the emphasis (weight) minimum observed errors.}
+\item{VTM.confidence}{An array of dimension J×K×2 containing the (1 – \code{confidence}) limits of the confidence intervals for the proportions of vote transitions from election 1 to election 2, derived from the intermediate estimates. This is a \code{NULL} if \code{confidence = NULL}.}
+\item{VTM.units.confidence}{An array of dimension J×K×I×2 containing the (1 – \code{confidence}) limits of the confidence intervals for the proportions of vote transitions from election 1 to election 2 in each unit, derived from the intermediate estimates. This is a \code{NULL} if \code{confidence = NULL}.}
+\item{VTM.votes.units.intermediate}{ An array of order JxKxIxI with the intermediate estimated voter transitions from election 1 to election 2 attained in each unit with each rescaled unit. This is a \code{NULL} array if \code{confidence = NULL}.}
 \item{VTM.sequence}{ Array of order JxKxlength(emphasis) with the global estimated matrices corresponding to each weight.}
 \item{zeros}{ A list of vectors of length two, indicating the election options for which no transfer of votes are allowed between election 1 and election 2.}
 \item{errors}{ A matrix of order Ixlength(emphasis) with the expected errors for each unit and weight. The
 solution determined by \code{VTM.prop.units} or \code{VTM.votes.units} is the one obtained combining the unit solutions
 corresponding to the minimum observed errors.}
-\item{VTM.prop.units.by.emphasis}{ An array of order JxKxIxlength(emphasis) with the estimated proportions of vote transitions from election 1 to election 2 attained in each unit for each weight.
+\item{VTM.prop.units.by.emphasis}{ An array of order JxKxIxlength(emphasis) with the final estimated proportions of vote transitions from election 1 to election 2 attained in each unit for each weight.
 This is a \code{NULL} array if \code{save.local.by.emphasis = FALSE}.}
 \item{deterministic.bounds}{ A list of two matrices of order JxK and two arrays of order JxKxI containing for each vote transition the lower and upper allowed proportions given the observed aggregates.}
 \item{inputs}{ A list containing all the objects with the values used as arguments by the function.}

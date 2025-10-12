@@ -36,7 +36,7 @@ second-round of 2017 Presidential Election}
 }}
 
 \source{
-Own elaboration from data available in \url{https://www.francetvinfo.fr/elections/resultats/}, retrieved 7 May 2017.
+Own elaboration from data available in \url{https://www.franceinfo.fr/elections/resultats/}, retrieved 7 May 2017.
 }
 
 \keyword{datasets}
